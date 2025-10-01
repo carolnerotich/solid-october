@@ -1,0 +1,4 @@
+#First git hub repository 
+our objectives:
+1. get practice git ang github
+2.second objective
